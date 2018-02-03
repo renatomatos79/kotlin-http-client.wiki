@@ -10,6 +10,8 @@
 json-server --watch db\db.json
 ```
 
+[Youtube - Trabalhando com JSON Server](https://www.youtube.com/watch?v=BwzMrP6gZcw&index=9&list=PL4G9uRWxf6dZiH-sYqAvYSoZ7NqtNfL1T)
+
 ### JSON retornado pelo serviço http://localhost:3000/services
 ```
 [
