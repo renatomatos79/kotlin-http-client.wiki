@@ -4,7 +4,7 @@
 1. [java-json.jar](http://www.java2s.com/Code/Jar/j/Downloadjavajsonjar.htm)
 2. [gson-2.2.2.jar](http://www.java2s.com/Code/Jar/g/Downloadgson222jar.htm)
 
-## Comparação dos projetos <br>
+## Comparação dos métodos <br>
 ### Ativando o JSON-Server
 ```
 json-server --watch db\db.json
